@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .glass {
+    @apply bg-white/10 backdrop-blur-xl border border-white/20;
+  }
+  .neon-glow {
+    box-shadow: 0 0 20px rgba(230, 80, 27, 0.5);
+  }
+  .tilt-hover {
+    transform-style: preserve-3d;
+  }
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
